@@ -90,10 +90,6 @@ nav {
     text-align: center;
 }
 
-.s4-box, button {
-    background-color: #3882F6;
-}
-
 button {
     padding: 10px 40px;
     border-radius: 4px;
@@ -127,10 +123,53 @@ button {
     font-weight: 700;
 }
 
+.section-4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s4-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 90px;
+    width: 1000px;
+}
+
+.s4-box-lside {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 .s4-box-lside-header {
     font-size: 32px;
-    color: #1F2937;
     font-weight: 900;
+}
+
+.s4-box-lside-header, .s4-box-lside-text p {
+    color: white;
+    margin: 0;
+}
+
+.s4-box-lside-text p {
+    font-weight: 100;
+}
+
+.s4-box-button {
+    border-radius: 4px;
+    border: 2px solid white;
+}
+
+.s4-box, button {
+    background-color: #3882F6;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px 200px;
 }
 
 ul, ol {
