@@ -101,6 +101,32 @@ button {
     border: none;
 }
 
+.section-3 {
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 280px;
+    padding-right: 280px;
+}
+
+.s3-quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.s3-ref {
+    align-self: flex-end;
+    font-size: 20px;
+}
+
+.s3-ref p {
+    font-weight: 700;
+}
+
 .s4-box-lside-header {
     font-size: 32px;
     color: #1F2937;
