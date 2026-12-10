@@ -2,6 +2,7 @@ body {
     display: flex;
     flex-direction: column;
     font-family: 'Roboto', sans-serif;
+    margin: 0 auto;
 }
 
 nav, footer, .section-1 {
@@ -11,14 +12,15 @@ nav, footer, .section-1 {
 
 nav {
     display: flex;
-    justify-content: space-around;
-    padding: 10px;
+    justify-content: space-between;
+    padding: 20px 200px;
 }
 
 .navbars {
     display: flex;
     flex-direction: row;
-    gap: 10px;
+    justify-content: space-between;
+    gap: 30px;
 }
 
 .logo {
@@ -28,12 +30,13 @@ nav {
 
 .section-1, .section-2, .section-3, .section-4 {
     height: 60vh;
-    padding: 20px;
+    padding: 10px 200px;
 }
 
 .section-1 {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
+    padding-top: 70px;
 }
 
 .s1-lside {
@@ -56,8 +59,52 @@ nav {
     color: #F9FAF8;
 }
 
-.s4-box {
+.section-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.s2-content {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.s2-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 200px;
+}
+
+.s2-card img {
+    width: 200px;
+    height: auto;
+    border: 2px solid #3882F6;
+    border-radius: 8px;
+}
+
+.s2-card p {
+    text-align: center;
+}
+
+.s4-box, button {
     background-color: #3882F6;
+}
+
+button {
+    padding: 10px 40px;
+    border-radius: 4px;
+    color: white;
+    border: none;
+}
+
+.s4-box-lside-header {
+    font-size: 32px;
+    color: #1F2937;
+    font-weight: 900;
 }
 
 ul, ol {
